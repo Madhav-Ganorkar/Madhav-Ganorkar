@@ -2,10 +2,11 @@
 
 <p align="center">Welcome to my GitHub page!</p>
 
+<p align="center"><b>I'm Madhav Ganorkar</b></p>
+
 <p align="center">
-I'm <b>Madhav Ganorkar</b><br>
 🎓 Aspiring Data Analyst skilled in <b>Data Science</b>, <b>Machine Learning</b>, and <b>Data Visualization</b>.<br>
-💡 Passionate about building real-world projects and solving problems using Python, SQL, Power BI, and Excel.<br>
+💡 Passionate about building real-world projects and solving problems using <b>Python</b>, <b>SQL</b>, <b>Power BI</b>, and <b>Excel</b>.<br>
 🔍 Currently learning, growing, and open to collaboration or internship opportunities!
 </p>
 
@@ -67,6 +68,7 @@ I'm <b>Madhav Ganorkar</b><br>
 <p>
   <img src="https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white"/>
 </p>
+
 
 
 
